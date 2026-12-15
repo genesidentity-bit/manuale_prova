@@ -10,5 +10,11 @@
   "homeBg": "immagine",
   "homeImage": "uploads/screensaver2.jpg",
   "homeText": "bianco",
-  "homeLogo": "nessuno"
+  "homeLogo": "nessuno",
+  "homeTitleAt": [
+    794,
+    760,
+    1920,
+    1200
+  ]
 }

@@ -184,6 +184,8 @@ function render(B,D,first){
  document.getElementById("homeTitle").textContent = B.title||"";
  document.querySelectorAll('[data-logo="home"]').forEach(e=>e.innerHTML=B.homeLogo==="nessuno"?"":logoHTML(B.homeLogo==="negativo"?(B.logoNegative||B.logo):B.logo));
  document.getElementById("homeSub").textContent = B.homeSubtitle||"";
+ /* solo questo manuale: titolo della home allineato a un punto dell'immagine di fondo (homeTitleAt = [x, y, larghezza, altezza] in pixel dell'immagine) */
+ window.__titleAt = (B.homeBg==="immagine" && Array.isArray(B.homeTitleAt)) ? B.homeTitleAt : null; placeHomeTitle();
  document.getElementById("homeIntro").innerHTML = B.homeIntro ? fmt(B.homeIntro) : "";
  document.body.dataset.hl = B.homeLogoSize||"medio";
  const hb = B.homeBg||"bianco";
@@ -246,6 +248,14 @@ function render(B,D,first){
 const side = document.getElementById("side"), burger = document.getElementById("burger");
 burger.addEventListener("click",()=>{const o=side.classList.toggle("open");burger.setAttribute("aria-expanded",o)});
 side.addEventListener("click",e=>{if(e.target.closest("a")){side.classList.remove("open");burger.setAttribute("aria-expanded",false)}});
+function placeHomeTitle(){
+ const h=document.querySelector(".home"), c=h&&h.querySelector(".hcorner"); if(!c) return;
+ const t=window.__titleAt;
+ if(!t || matchMedia("(max-width:1000px)").matches){ c.style.left=c.style.top=c.style.right=c.style.maxWidth=c.style.textAlign=""; return; }
+ const [x,y,iw,ih]=t, W=h.clientWidth, H=h.clientHeight, sc=Math.max(W/iw,H/ih);
+ Object.assign(c.style,{left:((W-iw*sc)/2+x*sc)+"px", top:((H-ih*sc)/2+y*sc)+"px", right:"auto", maxWidth:"none", textAlign:"left"});
+}
+addEventListener("resize", placeHomeTitle);
 start();
 
 /* Clic su menu, pallini e logo: scorrimento animato di 1,5 s con partenza e arrivo morbidi */
