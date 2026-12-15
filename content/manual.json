@@ -1,254 +1,71 @@
 [
   {
-    "letter": "A",
-    "title": "Piattaforma del brand",
-    "intro": "",
-    "tavole": [
-      {
-        "title": "Brand platform",
-        "text": "Gli elementi immateriali che rendono il brand riconoscibile e guidano ogni scelta.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      },
-      {
-        "title": "Valori chiave",
-        "text": "I principi in cui l'azienda crede.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [
-          {
-            "label": "Valore 1",
-            "value": "Frase breve."
-          },
-          {
-            "label": "Valore 2",
-            "value": "Frase breve."
-          },
-          {
-            "label": "Valore 3",
-            "value": "Frase breve."
-          }
-        ],
-        "colors": [],
-        "font": ""
-      },
-      {
-        "title": "Essenza",
-        "text": "L'idea centrale del brand, in poche parole.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      },
-      {
-        "title": "Carattere",
-        "text": "La personalità del brand.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      },
-      {
-        "title": "Tono di voce",
-        "text": "Come parla il brand.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      },
-      {
-        "title": "Posizionamento",
-        "text": "Dove si colloca il brand rispetto ai concorrenti.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      },
-      {
-        "title": "Visione",
-        "text": "Che cosa l'azienda vuole diventare.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      },
-      {
-        "title": "Missione",
-        "text": "Che cosa fa ogni giorno per arrivarci.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      },
-      {
-        "title": "Pay-off",
-        "text": "La frase che accompagna il marchio.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      },
-      {
-        "title": "Claim",
-        "text": "La promessa strategica.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      }
-    ]
-  },
-  {
     "letter": "B",
     "title": "Core branding",
-    "intro": "",
     "tavole": [
       {
         "title": "Marchio",
         "text": "Descrizione del marchio e del suo significato.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
+        "download": "uploads/marchio.png",
+        "background": "bianco"
       },
       {
         "title": "Logo",
         "text": "Il logotipo: carattere, colore, regole d'uso.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
+        "background": "bianco"
       },
       {
         "title": "Versione positiva",
         "text": "La versione principale a colori.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
+        "background": "bianco"
       },
       {
         "title": "Versione monocromatica",
         "text": "Per la stampa a un colore.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
+        "background": "bianco"
       },
       {
         "title": "Versione al tratto",
         "text": "Per incisione, timbratura e tecniche simili.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
+        "background": "bianco"
       },
       {
         "title": "Versione al tratto negativa",
         "text": "Per fondi scuri.",
-        "image": "",
-        "download": "",
-        "background": "nero",
-        "specs": [],
-        "colors": [],
-        "font": ""
+        "background": "nero"
       },
       {
         "title": "Negativa su fondo colore o fotografico",
         "text": "Uso su fondi colorati o foto.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
+        "background": "bianco"
       },
       {
         "title": "Tecniche speciali",
         "text": "Secco, vetro acidato, metallo, legno, pelle.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
+        "background": "bianco"
       },
       {
         "title": "Marchio-logo e pay-off",
         "text": "Posizione fissa del pay-off.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
+        "background": "bianco"
       },
       {
         "title": "Griglia",
         "text": "La griglia di costruzione del marchio.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
+        "background": "bianco"
       },
       {
         "title": "Area di rispetto",
         "text": "Spazio libero minimo e allineamenti del testo.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
+        "background": "bianco"
       },
       {
         "title": "Combinazione con altri marchi",
         "text": "Regole per affiancare altri marchi.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
+        "background": "bianco"
       },
       {
         "title": "Dimensione minima",
-        "text": "",
-        "image": "",
-        "download": "",
         "background": "bianco",
         "specs": [
           {
@@ -259,47 +76,29 @@
             "label": "Digitale",
             "value": "— px"
           }
-        ],
-        "colors": [],
-        "font": ""
+        ]
       },
       {
         "title": "Elemento grafico",
         "text": "Il segno grafico ricavato dal marchio.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
+        "background": "bianco"
       },
       {
         "title": "Carattere istituzionale",
         "text": "Il font principale.",
-        "image": "",
-        "download": "",
         "background": "colore",
-        "specs": [],
-        "colors": [],
         "font": "Montserrat"
       },
       {
         "title": "Carattere complementare",
         "text": "Il font per Office.",
-        "image": "",
-        "download": "",
         "background": "colore",
-        "specs": [],
-        "colors": [],
         "font": "Arial"
       },
       {
         "title": "Colori istituzionali",
         "text": "I colori di base.",
-        "image": "",
-        "download": "",
         "background": "bianco",
-        "specs": [],
         "colors": [
           {
             "name": "Colore primario",
@@ -311,16 +110,12 @@
             "hex": "#000000",
             "values": "PMS · CMYK · RGB"
           }
-        ],
-        "font": ""
+        ]
       },
       {
         "title": "Colori complementari",
         "text": "La palette di supporto.",
-        "image": "",
-        "download": "",
         "background": "bianco",
-        "specs": [],
         "colors": [
           {
             "name": "Colore 1",
@@ -342,18 +137,12 @@
             "hex": "#EEEEEE",
             "values": "CMYK · RGB"
           }
-        ],
-        "font": ""
+        ]
       },
       {
         "title": "Errori da evitare",
         "text": "Esempi di uso scorretto. Usare sempre i file originali.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
+        "background": "bianco"
       }
     ]
   },
@@ -364,9 +153,6 @@
     "tavole": [
       {
         "title": "Carta intestata",
-        "text": "",
-        "image": "",
-        "download": "",
         "background": "bianco",
         "specs": [
           {
@@ -385,149 +171,32 @@
             "label": "Supporto",
             "value": "—"
           }
-        ],
-        "colors": [],
-        "font": ""
+        ]
       },
       {
         "title": "Busta commerciale",
-        "text": "",
-        "image": "",
-        "download": "",
         "background": "bianco",
         "specs": [
           {
             "label": "Formato",
             "value": "230×110"
           }
-        ],
-        "colors": [],
-        "font": ""
+        ]
       },
       {
         "title": "Biglietto da visita",
-        "text": "",
-        "image": "",
-        "download": "",
         "background": "bianco",
         "specs": [
           {
             "label": "Formato",
             "value": "85×55"
           }
-        ],
-        "colors": [],
-        "font": ""
+        ]
       },
       {
         "title": "Presentazione PowerPoint",
         "text": "Modello pronto. Non cambiare font, corpi e colori.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      },
-      {
-        "title": "Firma email",
-        "text": "Da copiare nel programma di posta.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      }
-    ]
-  },
-  {
-    "letter": "D",
-    "title": "Comunicazioni",
-    "intro": "",
-    "tavole": [
-      {
-        "title": "Calendario",
-        "text": "Esempio di realizzazione.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      },
-      {
-        "title": "Social media",
-        "text": "Template per i post.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      }
-    ]
-  },
-  {
-    "letter": "E",
-    "title": "Marcature",
-    "intro": "",
-    "tavole": [
-      {
-        "title": "Insegna",
-        "text": "",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [
-          {
-            "label": "Formato",
-            "value": "—"
-          },
-          {
-            "label": "Materiale",
-            "value": "—"
-          }
-        ],
-        "colors": [],
-        "font": ""
-      },
-      {
-        "title": "Veicoli",
-        "text": "",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      },
-      {
-        "title": "Gadget",
-        "text": "",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      }
-    ]
-  },
-  {
-    "letter": "F",
-    "title": "Download",
-    "intro": "",
-    "tavole": [
-      {
-        "title": "Pacchetto marchio completo",
-        "text": "Tutte le versioni del marchio.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
+        "background": "bianco"
       }
     ]
   }
