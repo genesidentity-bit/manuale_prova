@@ -164,7 +164,7 @@ addEventListener("message", e=>{
  if (m.type!=="manuale-preview") return;
  window.__preview = true; window.__media = m.media||{};
  render(m.brand, m.manual, false);
- if (m.goto) { const el=document.getElementById(m.goto); if(el){document.documentElement.style.scrollBehavior="auto";scrollTo(0,el.getBoundingClientRect().top+scrollY);document.documentElement.style.scrollBehavior="";} }
+ if (m.goto) { const el=document.getElementById(m.goto); if(el){document.documentElement.style.scrollBehavior="auto";scrollTo(0,el.getBoundingClientRect().top+scrollY-(document.querySelector(".bar")?.offsetHeight||0));document.documentElement.style.scrollBehavior="";} }
 });
 if (new URLSearchParams(location.search).has("preview")) { window.__preview = true; parent.postMessage({type:"manuale-ready"},"*"); }
 
@@ -254,7 +254,7 @@ start();
  const ease = x => x<.5 ? 4*x*x*x : 1-Math.pow(-2*x+2,3)/2;
  window.animTo = (el, dur=1500) => {
   if (!el) return;
-  const from = scrollY, to = el.getBoundingClientRect().top + scrollY, d = still.matches ? 0 : dur;
+  const from = scrollY, to = el.getBoundingClientRect().top + scrollY - (document.querySelector(".bar")?.offsetHeight||0), d = still.matches ? 0 : dur;
   const root = document.documentElement; root.style.scrollBehavior = "auto"; window.animBusy = true;
   const t0 = performance.now();
   const step = now => {
