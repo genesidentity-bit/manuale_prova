@@ -319,13 +319,13 @@
         "colors": [
           {
             "name": "Rosso Elmeg",
-            "hex": "#CF102D",
-            "values": "PMS 186 C · HTML #CF102D"
+            "hex": "#CB2229",
+            "values": "PANTONE 186 C · CMYK 0 100 100 0 · RGB 203 34 41 · HEX #CB2229"
           },
           {
             "name": "Nero Elmeg",
-            "hex": "#000000",
-            "values": "Valori da inserire"
+            "hex": "#272525",
+            "values": "CMYK 0 0 0 100 · RGB 39 37 37 · HEX #272525"
           }
         ],
         "font": ""
