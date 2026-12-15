@@ -10,7 +10,30 @@ content:
     format: json
     fields:
       - { name: name, label: "Nome del brand", type: string, required: true }
-      - { name: title, label: "Testo della home", type: string }
+      - { name: title, label: "Home: titolo (in alto a destra)", type: string }
+      - { name: homeSubtitle, label: "Home: sottotitolo (es. Edizione 2027)", type: string }
+      - { name: homeIntro, label: "Home: introduzione (facoltativa)", type: text }
+      - name: homeBg
+        label: "Home: fondo"
+        type: select
+        options:
+          values: [bianco, colore, nero, immagine]
+      - { name: homeImage, label: "Home: immagine di fondo (solo con fondo immagine)", type: image }
+      - name: homeText
+        label: "Home: colore dei testi sull'immagine"
+        type: select
+        options:
+          values: [nero, bianco]
+      - name: homeLogo
+        label: "Home: versione del logo"
+        type: select
+        options:
+          values: [positivo, negativo]
+      - name: homeLogoSize
+        label: "Home: dimensione del logo"
+        type: select
+        options:
+          values: [piccolo, medio, grande]
       - { name: primary, label: "Colore principale (HEX es. #CF102D)", type: string }
       - { name: sidebar, label: "Colore barra laterale (HEX)", type: string }
       - { name: sidebarText, label: "Colore testo barra laterale (HEX)", type: string }
