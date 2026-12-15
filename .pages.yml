@@ -28,7 +28,7 @@ content:
         label: "Home: versione del logo"
         type: select
         options:
-          values: [positivo, negativo]
+          values: [positivo, negativo, nessuno]
       - name: homeLogoSize
         label: "Home: dimensione del logo"
         type: select

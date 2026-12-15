@@ -182,7 +182,7 @@ function render(B,D,first){
  document.querySelectorAll('[data-logo="pos"]').forEach(e=>e.innerHTML=logoHTML(B.logo));
  document.querySelectorAll('[data-logo="neg"]').forEach(e=>e.innerHTML=logoHTML(B.logoNegative||B.logo));
  document.getElementById("homeTitle").textContent = B.title||"";
- document.querySelectorAll('[data-logo="home"]').forEach(e=>e.innerHTML=logoHTML(B.homeLogo==="negativo"?(B.logoNegative||B.logo):B.logo));
+ document.querySelectorAll('[data-logo="home"]').forEach(e=>e.innerHTML=B.homeLogo==="nessuno"?"":logoHTML(B.homeLogo==="negativo"?(B.logoNegative||B.logo):B.logo));
  document.getElementById("homeSub").textContent = B.homeSubtitle||"";
  document.getElementById("homeIntro").innerHTML = B.homeIntro ? fmt(B.homeIntro) : "";
  document.body.dataset.hl = B.homeLogoSize||"medio";
