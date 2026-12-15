@@ -94,7 +94,7 @@ main{margin-left:var(--side)}
 
 <style>
 .sec{min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) 31%;gap:9%;align-items:center;padding:60px 6% 60px 60px}
-.sec.dark{background:#000;color:#fff}.sec.primary{background:var(--primary);color:#fff}
+.sec.dark{background:#000;color:#fff}.sec.primary{background:var(--primary);color:#fff}.sec.secondary{background:var(--secondary,#888);color:var(--sec-ink,#fff)}
 .sec h3{font-size:36px;line-height:42px;font-weight:400;margin:0 0 22px}
 .sec p{font-size:16px;line-height:20px;margin:0 0 16px}
 .spec{margin:0 0 16px;font-size:14px;line-height:18px}
@@ -102,12 +102,12 @@ main{margin-left:var(--side)}
 .dl{display:inline-flex;align-items:center;gap:6px;color:var(--primary);font-size:14px;text-transform:uppercase;margin-top:12px;min-height:44px}
 .dl svg{width:26px;height:26px}
 .dl{gap:10px}.dl:hover{text-decoration:underline;text-underline-offset:4px}
-.sec.primary .dl{color:#fff}
+.sec.primary .dl,.sec.secondary .dl{color:inherit}
 .art{display:grid;place-items:center;min-height:60vh}
 .art img{max-width:100%;max-height:75vh}
 .art img.shadow{box-shadow:0 2px 4px rgb(0 0 0/.06),0 12px 32px rgb(0 0 0/.12)}
 .tav{width:min(100%,520px);aspect-ratio:4/3;border:1px dashed #cfcfcf;display:grid;place-items:center;text-align:center;color:#9a9a9a;font-size:13px;line-height:1.4}
-.dark .tav{border-color:#444}.primary .tav{border-color:#ffffff80;color:#fff}
+.dark .tav{border-color:#444}.primary .tav{border-color:#ffffff80;color:#fff}.secondary .tav{border-color:currentColor;color:inherit;opacity:.6}
 .tav b{display:block;font-size:28px;font-weight:400;opacity:.5}
 .sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,120px),1fr));gap:16px;width:min(100%,560px)}
 .sw div{font-size:12px;line-height:16px}
@@ -175,6 +175,7 @@ if (new URLSearchParams(location.search).has("preview")) { window.__preview = tr
 function render(B,D,first){
  const r=document.documentElement.style;
  r.setProperty("--primary",B.primary||"#000");r.setProperty("--side-bg",B.sidebar||"#000");r.setProperty("--side-ink",B.sidebarText||"#fff");
+ { const h=(B.secondary||"").replace("#",""), ok=/^[0-9a-f]{6}$/i.test(h); r.setProperty("--secondary", ok?"#"+h:"#888"); const L=ok?[0,2,4].map(i=>{const c=parseInt(h.substr(i,2),16)/255;return c<=.03928?c/12.92:((c+.055)/1.055)**2.4}).reduce((a,c,i)=>a+c*[.2126,.7152,.0722][i],0):0; const ink=L>.4?"nero":"bianco"; r.setProperty("--sec-ink", ink==="nero"?"#000":"#fff"); document.body.dataset.sink=ink; }
  r.setProperty("--font",`"${B.font||"Montserrat"}",system-ui,sans-serif`);
  document.body.dataset.cover = B.coverStyle || "disco";
  r.setProperty("--cover-img", B.coverImage ? `url("${media(B.coverImage)}")` : "none");
@@ -214,7 +215,7 @@ function render(B,D,first){
   if (t.font) { loadFont(t.font); return `<div class="stype" style="font-family:'${esc(t.font)}',sans-serif">Aa Bb Cc Dd Ee Ff<br>0123456789<small>${esc(t.font)}</small></div>`; }
   return `<div class="tav"><div><b>${lab(t.code)}</b>${esc(t.title)}<br>tavola da inserire</div></div>`;
  };
- const bgc = {nero:"dark",colore:"primary"};
+ const bgc = {nero:"dark",colore:"primary",secondario:"secondary"};
  const block = t => `<article class="sec ${bgc[t.background]||""}" id="${t.code}">
    <div class="art">${art(t)}</div>
    <div><h3>${lab(t.code)} ${esc(t.title)}</h3>
@@ -245,7 +246,7 @@ function render(B,D,first){
  dotsEl.innerHTML = targets.map(([id,l])=>`<a href="#${esc(id)}" data-t="${esc(id)}"><i></i><span>${esc(l)}</span></a>`).join("");
  const dots=[...dotsEl.querySelectorAll("a")], secs=targets.map(([id])=>document.getElementById(id));
  const upd=()=>{const y=scrollY+innerHeight/2;let k=0;secs.forEach((e,i)=>{if(e&&e.offsetTop<=y)k=i});dots.forEach((d,i)=>d.classList.toggle("on",i===k));
-  const mid=innerHeight/2, el=[...document.querySelectorAll(".cover,.sec")].find(x=>{const r=x.getBoundingClientRect();return r.top<=mid&&r.bottom>=mid}), inv=el&&el.matches(".sec.dark,.sec.primary,[data-cover=pieno] .cover,[data-cover=immagine][data-cink=bianco] .cover");dotsEl.classList.toggle("inv",!!inv)};
+  const mid=innerHeight/2, el=[...document.querySelectorAll(".cover,.sec")].find(x=>{const r=x.getBoundingClientRect();return r.top<=mid&&r.bottom>=mid}), inv=el&&(el.matches(".sec.secondary")&&document.body.dataset.sink==="bianco"||el.matches(".sec.dark,.sec.primary,[data-cover=pieno] .cover,[data-cover=immagine][data-cink=bianco] .cover"));dotsEl.classList.toggle("inv",!!inv)};
  addEventListener("scroll",upd,{passive:true});upd();
  if (first && location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }
