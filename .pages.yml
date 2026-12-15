@@ -17,6 +17,17 @@ content:
       - { name: font, label: "Google Font (nome esatto es. Montserrat)", type: string }
       - { name: logo, label: "Logo (SVG o PNG, positivo)", type: image }
       - { name: logoNegative, label: "Logo per barra scura (facoltativo)", type: image }
+      - name: coverStyle
+        label: "Copertine dei capitoli"
+        type: select
+        options:
+          values: [pieno, disco, immagine]
+      - { name: coverImage, label: "Immagine copertine (solo con stile immagine)", type: image }
+      - name: coverText
+        label: "Colore titolo sulle copertine immagine"
+        type: select
+        options:
+          values: [bianco, nero]
 
   - name: manual
     label: Capitoli e tavole
