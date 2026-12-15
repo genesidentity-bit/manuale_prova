@@ -76,7 +76,7 @@ main{margin-left:var(--side)}
 .cover{min-height:100vh;position:relative;overflow:hidden;display:flex;align-items:center;padding:0 clamp(24px,7vw,100px);color:#fff}
 .cover h2{position:relative;font-size:36px;line-height:42px;font-weight:400;margin:0;white-space:nowrap}
 [data-cover=pieno] .cover{background:var(--primary)}
-[data-cover=pieno] .cover h2{white-space:normal;max-width:6.5em}
+
 [data-cover=disco] .cover::before{content:"";position:absolute;width:min(130vh,95vw);aspect-ratio:1;border-radius:50%;background:var(--primary);left:calc(-1 * min(30vh,22vw));top:50%;transform:translateY(-50%)}
 [data-cover=immagine] .cover{background:#f2f2f2 var(--cover-img,none) center/cover no-repeat;color:var(--cover-ink,#fff)}
 @media(max-width:1000px){.cover{min-height:70vh;margin-right:0!important}[data-cover=disco] .cover::before{width:130vw;left:-45vw}.home .hcorner{position:static;text-align:center;margin:24px auto 0;max-width:none}}
