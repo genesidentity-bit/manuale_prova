@@ -402,7 +402,8 @@
           }
         ],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Carta intestata primo foglio · lettera tipo",
@@ -435,7 +436,8 @@
           }
         ],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Carta intestata segue foglio · lettera tipo",

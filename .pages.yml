@@ -47,6 +47,7 @@ content:
           - { name: title, label: "Titolo tavola", type: string, required: true }
           - { name: text, label: "Testo", type: text }
           - { name: image, label: "Immagine tavola", type: image }
+          - { name: shadow, label: "Ombra leggera sotto l'immagine", type: boolean }
           - { name: download, label: "File da scaricare (zip, pdf…)", type: file }
           - name: background
             label: Sfondo

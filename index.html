@@ -93,6 +93,7 @@ main{margin-left:var(--side)}
 .sec.primary .dl{color:#fff}.sec.primary .dl:hover svg{background:#fff;color:var(--primary);border-color:#fff}
 .art{display:grid;place-items:center;min-height:60vh}
 .art img{max-width:100%;max-height:75vh}
+.art img.shadow{box-shadow:0 2px 4px rgb(0 0 0/.06),0 12px 32px rgb(0 0 0/.12)}
 .tav{width:min(100%,520px);aspect-ratio:4/3;border:1px dashed #cfcfcf;display:grid;place-items:center;text-align:center;color:#9a9a9a;font-size:13px;line-height:1.4}
 .dark .tav{border-color:#444}.primary .tav{border-color:#ffffff80;color:#fff}
 .tav b{display:block;font-size:28px;font-weight:400;opacity:.5}
@@ -185,7 +186,7 @@ function render(B,D,first){
   : `<details data-k="${esc(c.letter)}"><summary>${esc(c.letter)}. ${esc(c.title)}</summary><ul>${(c.tavole||[]).map(t=>`<li><a href="#${t.code}" data-id="${t.code}">${lab(t.code)} ${esc(t.title)}</a></li>`).join("")}</ul></details>`).join("");
 
  const art = t => {
-  if (t.image) return `<img src="${esc(media(t.image))}" alt="${esc(lab(t.code)+" "+t.title)}" loading="lazy">`;
+  if (t.image) return `<img${t.shadow?' class="shadow"':""} src="${esc(media(t.image))}" alt="${esc(lab(t.code)+" "+t.title)}" loading="lazy">`;
   if (t.colors?.length) return `<div class="sw">${t.colors.map(c=>`<div><i style="background:${esc(c.hex)}"></i><b>${esc(c.name)}</b>${esc(c.hex)}<br>${esc(c.values)}</div>`).join("")}</div>`;
   if (t.font) { loadFont(t.font); return `<div class="stype" style="font-family:'${esc(t.font)}',sans-serif">Aa Bb Cc Dd Ee Ff<br>0123456789<small>${esc(t.font)}</small></div>`; }
   return `<div class="tav"><div><b>${lab(t.code)}</b>${esc(t.title)}<br>tavola da inserire</div></div>`;
