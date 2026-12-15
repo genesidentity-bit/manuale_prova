@@ -186,8 +186,17 @@ start();
   const next = ps[Math.min(ps.length-1, Math.max(0, cur+dir))];
   if (next===p) return true;
   lock = true;
-  scrollTo({top: next.getBoundingClientRect().top + scrollY, behavior: still.matches ? "auto" : "smooth"});
-  setTimeout(()=>lock=false, 900);
+  const from = scrollY, to = next.getBoundingClientRect().top + scrollY, dur = still.matches ? 0 : 1100;
+  const ease = x => x<.5 ? 4*x*x*x : 1-Math.pow(-2*x+2,3)/2;   // easeInOutCubic: parte e arriva morbido
+  const root = document.documentElement; root.style.scrollBehavior = "auto";
+  const t0 = performance.now();
+  const step = now => {
+   const k = dur ? Math.min(1,(now-t0)/dur) : 1;
+   scrollTo(0, from + (to-from)*ease(k));
+   if (k<1) requestAnimationFrame(step);
+   else { root.style.scrollBehavior = ""; setTimeout(()=>lock=false, 350); }   // pausa: assorbe l'inerzia del trackpad
+  };
+  requestAnimationFrame(step);
   return true;
  };
  addEventListener("wheel", e=>{
