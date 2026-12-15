@@ -5,61 +5,83 @@
     "tavole": [
       {
         "title": "Marchio",
-        "text": "Descrizione del marchio e del suo significato.",
+        "text": "Il marchio Elmeg è composto da una “e” che, con un movimento fluido, genera una fascia che si avvolge in un abbraccio in coerenza con la filosofia aziendale, “Shaping together“.",
         "image": "uploads/marchio.png",
-        "download": "uploads/marchio.png",
-        "background": "bianco"
+        "download": "",
+        "background": "bianco",
+        "specs": [],
+        "colors": []
       },
       {
         "title": "Versione positiva",
         "text": "La versione principale a colori.",
-        "background": "bianco"
+        "background": "bianco",
+        "specs": [],
+        "colors": []
       },
       {
         "title": "Versione monocromatica",
         "text": "Per la stampa a un colore.",
-        "background": "bianco"
+        "background": "bianco",
+        "specs": [],
+        "colors": []
       },
       {
         "title": "Versione al tratto",
         "text": "Per incisione, timbratura e tecniche simili.",
-        "background": "bianco"
+        "background": "bianco",
+        "specs": [],
+        "colors": []
       },
       {
         "title": "Versione al tratto negativa",
         "text": "Per fondi scuri.",
-        "background": "nero"
+        "background": "nero",
+        "specs": [],
+        "colors": []
       },
       {
         "title": "Negativa su fondo colore o fotografico",
         "text": "Uso su fondi colorati o foto.",
-        "background": "bianco"
+        "background": "bianco",
+        "specs": [],
+        "colors": []
       },
       {
         "title": "Tecniche speciali",
         "text": "Secco, vetro acidato, metallo, legno, pelle.",
-        "background": "bianco"
+        "background": "bianco",
+        "specs": [],
+        "colors": []
       },
       {
         "title": "Marchio-logo e pay-off",
         "text": "Posizione fissa del pay-off.",
-        "background": "bianco"
+        "background": "bianco",
+        "specs": [],
+        "colors": []
       },
       {
         "title": "Griglia",
         "text": "La griglia di costruzione del marchio.",
-        "background": "bianco"
+        "background": "bianco",
+        "specs": [],
+        "colors": []
       },
       {
         "title": "Area di rispetto",
         "text": "Spazio libero minimo e allineamenti del testo.",
-        "background": "bianco"
+        "background": "bianco",
+        "specs": [],
+        "colors": []
       },
       {
         "title": "Combinazione con altri marchi",
         "text": "Regole per affiancare altri marchi.",
         "image": "uploads/B12 Combinazione con altri marchi.jpg",
-        "background": "bianco"
+        "background": "bianco",
+        "specs": [],
+        "colors": []
       },
       {
         "title": "Dimensione minima",
@@ -73,24 +95,31 @@
             "label": "Digitale",
             "value": "— px"
           }
-        ]
+        ],
+        "colors": []
       },
       {
         "title": "Elemento grafico",
         "text": "Il segno grafico ricavato dal marchio.",
-        "background": "bianco"
+        "background": "bianco",
+        "specs": [],
+        "colors": []
       },
       {
         "title": "Carattere istituzionale",
         "text": "Il font principale.",
         "background": "colore",
-        "font": "Montserrat"
+        "font": "Montserrat",
+        "specs": [],
+        "colors": []
       },
       {
         "title": "Carattere complementare",
         "text": "Il font per Office.",
         "background": "colore",
-        "font": "Arial"
+        "font": "Arial",
+        "specs": [],
+        "colors": []
       },
       {
         "title": "Colori istituzionali",
@@ -107,7 +136,8 @@
             "hex": "#000000",
             "values": "PMS · CMYK · RGB"
           }
-        ]
+        ],
+        "specs": []
       },
       {
         "title": "Colori complementari",
@@ -134,12 +164,15 @@
             "hex": "#EEEEEE",
             "values": "CMYK · RGB"
           }
-        ]
+        ],
+        "specs": []
       },
       {
         "title": "Errori da evitare",
         "text": "Esempi di uso scorretto. Usare sempre i file originali.",
-        "background": "bianco"
+        "background": "bianco",
+        "specs": [],
+        "colors": []
       }
     ]
   },
@@ -168,7 +201,8 @@
             "label": "Supporto",
             "value": "—"
           }
-        ]
+        ],
+        "colors": []
       },
       {
         "title": "Busta commerciale",
@@ -178,7 +212,8 @@
             "label": "Formato",
             "value": "230×110"
           }
-        ]
+        ],
+        "colors": []
       },
       {
         "title": "Biglietto da visita",
@@ -188,12 +223,15 @@
             "label": "Formato",
             "value": "85×55"
           }
-        ]
+        ],
+        "colors": []
       },
       {
         "title": "Presentazione PowerPoint",
         "text": "Modello pronto. Non cambiare font, corpi e colori.",
-        "background": "bianco"
+        "background": "bianco",
+        "specs": [],
+        "colors": []
       }
     ]
   }
