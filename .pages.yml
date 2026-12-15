@@ -1,0 +1,61 @@
+media:
+  input: uploads
+  output: uploads
+
+content:
+  - name: brand
+    label: Brand (nome, colori, font, logo)
+    type: file
+    path: content/brand.json
+    format: json
+    fields:
+      - { name: name, label: "Nome del brand", type: string, required: true }
+      - { name: title, label: "Testo della home", type: string }
+      - { name: primary, label: "Colore principale (HEX es. #CF102D)", type: string }
+      - { name: sidebar, label: "Colore barra laterale (HEX)", type: string }
+      - { name: sidebarText, label: "Colore testo barra laterale (HEX)", type: string }
+      - { name: font, label: "Google Font (nome esatto es. Montserrat)", type: string }
+      - { name: logo, label: "Logo (SVG o PNG, positivo)", type: image }
+      - { name: logoNegative, label: "Logo per barra scura (facoltativo)", type: image }
+
+  - name: manual
+    label: Capitoli e tavole
+    type: file
+    path: content/manual.json
+    format: json
+    list: true
+    fields:
+      - { name: letter, label: "Lettera capitolo (A, B, C…)", type: string, required: true }
+      - { name: title, label: "Titolo capitolo", type: string, required: true }
+      - { name: intro, label: "Nota introduttiva (facoltativa)", type: text }
+      - name: tavole
+        label: Tavole (numerate in automatico in base all'ordine)
+        type: object
+        list: { collapsible: true }
+        fields:
+          - { name: title, label: "Titolo tavola", type: string, required: true }
+          - { name: text, label: "Testo", type: text }
+          - { name: image, label: "Immagine tavola", type: image }
+          - { name: download, label: "File da scaricare (zip, pdf…)", type: file }
+          - name: background
+            label: Sfondo
+            type: select
+            default: bianco
+            options:
+              values: [bianco, nero, colore]
+          - name: specs
+            label: Specifiche (etichetta + valore)
+            type: object
+            list: true
+            fields:
+              - { name: label, label: "Etichetta", type: string }
+              - { name: value, label: "Valore", type: string }
+          - name: colors
+            label: Colori (solo per tavole colore)
+            type: object
+            list: true
+            fields:
+              - { name: name, label: "Nome", type: string }
+              - { name: hex, label: "HEX", type: string }
+              - { name: values, label: "Valori (PMS, CMYK, RGB…)", type: string }
+          - { name: font, label: "Campione font (nome Google Font, facoltativo)", type: string }

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manuale di identità visiva</title>
+<meta name="claude:search" content="Template riutilizzabile di manuale di identità visiva online, su una pagina unica. Barra laterale con logo e capitoli A–E, copertine di capitolo a tutta altezza, tavole con immagine a sinistra e testo a destra, link di download. Nome, colori, font, logo, immagini e file si gestiscono da un pannello CMS collegato a GitHub.">
+<script>
+/* Il sito legge i contenuti da content/brand.json e content/manual.json.
+   Si modificano da Pages CMS (pagescms.org): nessun codice da toccare. */
+</script>
+<style>
+:root{color-scheme:light;--primary:#CF102D;--side-bg:#000;--side-ink:#fff;--side:320px;--font:system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#000;font:16px/1.25 var(--font);overflow-x:clip}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--primary);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.side{position:fixed;inset:0 auto 0 0;width:var(--side);background:var(--side-bg);color:var(--side-ink);display:flex;flex-direction:column;padding:56px 36px 36px;z-index:20;overflow-y:auto}
+.logo{display:flex;align-items:center;gap:10px;font-size:40px;line-height:1}
+.logo img,.logo svg{max-height:60px;max-width:100%;width:auto}
+.nav{margin:auto 0;padding:40px 0}
+.nav>a,.nav summary{display:flex;justify-content:space-between;gap:12px;font-size:13px;font-weight:600;text-transform:uppercase;padding:12px 0;cursor:pointer;list-style:none;line-height:1.2}
+.nav summary::-webkit-details-marker{display:none}
+.nav summary::after{content:"+";font-weight:400}
+.nav details[open] summary::after{content:"–"}
+.nav ul{list-style:none;margin:0 0 8px;padding:0 0 0 2px}
+.nav li a{display:block;font-size:12px;padding:5px 0;opacity:.7}
+.nav a:hover,.nav summary:hover,.nav .on,.nav details.on>summary{color:var(--primary);opacity:1}
+.side small{font-size:13px}
+.bar{display:none}
+@media(max-width:1000px){
+.side{transform:translateX(-100%);transition:transform .25s;width:min(86vw,340px);padding:28px}
+.side.open{transform:none}
+.bar{display:flex;position:sticky;top:0;z-index:30;align-items:center;justify-content:space-between;padding:10px 16px;background:var(--side-bg);color:var(--side-ink)}
+.bar .logo{font-size:26px}.bar .logo img,.bar .logo svg{max-height:38px}
+.bar button{width:44px;height:44px;border:0;background:none;color:inherit;font-size:26px;cursor:pointer}}
+</style>
+<header class="bar">
+  <a class="logo" href="#home" data-logo="neg"></a>
+  <button id="burger" aria-label="Apri il menu" aria-expanded="false">☰</button>
+</header>
+<aside class="side" id="side">
+  <a class="logo" href="#home" data-logo="neg"></a>
+  <nav class="nav" id="nav"></nav>
+  <small id="sideTitle">Manuale di identità visiva</small>
+</aside>
+
+<style>
+main{margin-left:var(--side)}
+@media(max-width:1000px){main{margin-left:0}}
+.home{min-height:100vh;display:grid;place-items:center;position:relative;padding:40px}
+.home .logo{font-size:clamp(56px,9vw,120px)}
+.home .logo img,.home .logo svg{max-height:clamp(80px,14vw,170px);max-width:min(80vw,600px)}
+.home p{position:absolute;top:56px;right:clamp(24px,10vw,170px);font-size:22px;line-height:1.3;max-width:11em;margin:0}
+.cover{min-height:100vh;background:var(--primary);color:#fff;margin-right:40px;display:flex;align-items:center;padding:0 clamp(24px,7vw,100px)}
+.cover h2{font-size:36px;line-height:42px;font-weight:400;margin:0;max-width:6.5em}
+@media(max-width:1000px){.cover{margin-right:0;min-height:60vh}.home p{position:static;text-align:center;margin-top:24px}}
+.mark{display:inline-grid;place-items:center;width:1.25em;height:1.25em;border-radius:50%;background:var(--primary);color:#fff;font-weight:700;font-size:.9em}
+</style>
+<main>
+<section class="home" id="home">
+  <div><span class="logo" data-logo="pos"></span></div>
+  <p id="homeTitle"></p>
+</section>
+
+<style>
+.sec{min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) 266px;gap:60px;align-items:center;padding:60px 90px 60px 60px}
+.sec.dark{background:#000;color:#fff}.sec.primary{background:var(--primary);color:#fff}
+.sec h3{font-size:36px;line-height:42px;font-weight:400;margin:0 0 22px}
+.sec p{font-size:16px;line-height:20px;margin:0 0 16px}
+.spec{margin:0 0 16px;font-size:14px;line-height:18px}
+.spec dt{font-weight:700}.spec dd{margin:0 0 12px}
+.dl{display:inline-flex;align-items:center;gap:6px;color:var(--primary);font-size:14px;text-transform:uppercase;margin-top:12px;min-height:44px}
+.dl svg{width:20px;height:20px}
+.sec.primary .dl{color:#fff}
+.art{display:grid;place-items:center;min-height:60vh}
+.art img{max-width:100%;max-height:75vh}
+.tav{width:min(100%,520px);aspect-ratio:4/3;border:1px dashed #cfcfcf;display:grid;place-items:center;text-align:center;color:#9a9a9a;font-size:13px;line-height:1.4}
+.dark .tav{border-color:#444}.primary .tav{border-color:#ffffff80;color:#fff}
+.tav b{display:block;font-size:28px;font-weight:400;opacity:.5}
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,120px),1fr));gap:16px;width:min(100%,560px)}
+.sw div{font-size:12px;line-height:16px}
+.sw i{display:block;aspect-ratio:1;margin-bottom:8px;border:1px solid #e5e5e5}
+.sw b{display:block;font-size:13px}
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:28px 32px;width:min(100%,560px)}
+.vals b{display:block;font-size:22px;font-weight:400;color:var(--primary);margin-bottom:4px}
+.vals span{font-size:14px;line-height:18px}
+.big{font-size:clamp(36px,5vw,64px);color:var(--primary);line-height:1.05}
+.stype{font-size:clamp(28px,3.4vw,48px);line-height:1.3;text-align:center}
+.stype small{display:block;font-size:14px;opacity:.75}
+.list{width:min(100%,420px)}
+.list p{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e5e5e5;margin:0}
+.foot{padding:40px 60px;font-size:13px;color:#777}
+@media(max-width:1000px){.sec{grid-template-columns:minmax(0,1fr);gap:28px;padding:56px 20px;min-height:auto}.art{min-height:auto;order:2}}
+</style>
+<div id="chapters"></div>
+<footer class="foot" id="foot"></footer>
+</main>
+
+<script>
+{
+const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cloud = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.5a4 4 0 0 1-.5 8.5"/><path d="M12 12v8m-3-3 3 3 3-3"/></svg>`;
+const fontURL = f => "https://fonts.googleapis.com/css2?family="+encodeURIComponent(f).replace(/%20/g,"+")+":ital,wght@0,400;0,600;0,700;1,400&display=swap";
+const loadFont = f => { if(!f) return; const l=document.createElement("link"); l.rel="stylesheet"; l.href=fontURL(f); document.head.appendChild(l); };
+
+async function start(){
+ let B, D;
+ try {
+  [B, D] = await Promise.all(["content/brand.json","content/manual.json"].map(u=>fetch(u,{cache:"no-store"}).then(r=>{if(!r.ok)throw r.status;return r.json()})));
+ } catch(e) {
+  document.getElementById("chapters").innerHTML = `<p style="padding:60px">Contenuti non trovati (content/brand.json, content/manual.json). Apri il sito da GitHub Pages o da un server locale, non con doppio clic sul file.</p>`;
+  return;
+ }
+ const r=document.documentElement.style;
+ r.setProperty("--primary",B.primary||"#000");r.setProperty("--side-bg",B.sidebar||"#000");r.setProperty("--side-ink",B.sidebarText||"#fff");
+ r.setProperty("--font",`"${B.font||"Montserrat"}",system-ui,sans-serif`);
+ loadFont(B.font||"Montserrat");
+ const name = B.name||"Brand";
+ const logoHTML = src => src ? `<img src="${esc(src)}" alt="${esc(name)}">` : `<span>${esc(name.toLowerCase())}</span><span class="mark">${esc(name[0])}</span>`;
+ document.title = `${name} · Manuale di identità visiva`;
+ document.querySelectorAll('[data-logo="pos"]').forEach(e=>e.innerHTML=logoHTML(B.logo));
+ document.querySelectorAll('[data-logo="neg"]').forEach(e=>e.innerHTML=logoHTML(B.logoNegative||B.logo));
+ document.getElementById("homeTitle").textContent = B.title||"";
+ document.getElementById("foot").textContent = `${name} · Manuale di identità visiva · Uso interno. Usare sempre i file originali.`;
+
+ // numerazione automatica: A.01, A.02…
+ D.forEach(c=>(c.tavole||[]).forEach((t,i)=>{t.code=c.letter+String(i+1).padStart(2,"0")}));
+ const lab = c => c[0]+"."+c.slice(1);
+ const isDL = c => /^download$/i.test(c.title);
+
+ document.getElementById("nav").innerHTML = `<a href="#home">Home</a>` + D.map(c=> isDL(c)
+  ? `<a href="#chap-${esc(c.letter)}">${esc(c.title)}</a>`
+  : `<details data-k="${esc(c.letter)}"><summary>${esc(c.letter)}. ${esc(c.title)}</summary><ul>${(c.tavole||[]).map(t=>`<li><a href="#${t.code}" data-id="${t.code}">${lab(t.code)} ${esc(t.title)}</a></li>`).join("")}</ul></details>`).join("");
+
+ const art = t => {
+  if (t.image) return `<img src="${esc(t.image)}" alt="${esc(lab(t.code)+" "+t.title)}" loading="lazy">`;
+  if (t.colors?.length) return `<div class="sw">${t.colors.map(c=>`<div><i style="background:${esc(c.hex)}"></i><b>${esc(c.name)}</b>${esc(c.hex)}<br>${esc(c.values)}</div>`).join("")}</div>`;
+  if (t.font) { loadFont(t.font); return `<div class="stype" style="font-family:'${esc(t.font)}',sans-serif">Aa Bb Cc Dd Ee Ff<br>0123456789<small>${esc(t.font)}</small></div>`; }
+  return `<div class="tav"><div><b>${lab(t.code)}</b>${esc(t.title)}<br>tavola da inserire</div></div>`;
+ };
+ const bgc = {nero:"dark",colore:"primary"};
+ const block = t => `<article class="sec ${bgc[t.background]||""}" id="${t.code}">
+   <div class="art">${art(t)}</div>
+   <div><h3>${lab(t.code)} ${esc(t.title)}</h3>
+   ${t.text?`<p>${esc(t.text).replace(/\n/g,"<br>")}</p>`:""}
+   ${t.specs?.length?`<dl class="spec">${t.specs.map(s=>`<dt>${esc(s.label)}</dt><dd>${esc(s.value)}</dd>`).join("")}</dl>`:""}
+   ${t.download?`<a class="dl" href="${esc(t.download)}" download>${cloud}Download</a>`:""}
+   </div></article>`;
+
+ document.getElementById("chapters").innerHTML = D.map(c=>`<section id="chap-${esc(c.letter)}">
+  <div class="cover"><h2>${isDL(c)?"":esc(c.letter)+". "}${esc(c.title)}</h2></div>
+  ${c.intro?`<article class="sec"><div class="art"></div><div><p>${esc(c.intro)}</p></div></article>`:""}
+  ${(c.tavole||[]).map(block).join("")}</section>`).join("");
+
+ const links = [...document.querySelectorAll(".nav li a")], dets=[...document.querySelectorAll(".nav details")];
+ const io = new IntersectionObserver(es=>{es.forEach(en=>{if(!en.isIntersecting)return;const id=en.target.id;links.forEach(l=>l.classList.toggle("on",l.dataset.id===id));dets.forEach(d=>d.classList.toggle("on",id.startsWith(d.dataset.k)||id==="chap-"+d.dataset.k))})},{rootMargin:"-45% 0px -50% 0px"});
+ document.querySelectorAll(".sec[id],section[id^=chap]").forEach(s=>io.observe(s));
+ if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+
+const side = document.getElementById("side"), burger = document.getElementById("burger");
+burger.addEventListener("click",()=>{const o=side.classList.toggle("open");burger.setAttribute("aria-expanded",o)});
+side.addEventListener("click",e=>{if(e.target.closest("a")){side.classList.remove("open");burger.setAttribute("aria-expanded",false)}});
+start();
+}
+</script>
+</body>
+</html>
