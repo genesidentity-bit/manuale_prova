@@ -129,19 +129,37 @@ const fontURL = f => "https://fonts.googleapis.com/css2?family="+encodeURICompon
 const loadFont = f => { if(!f) return; const l=document.createElement("link"); l.rel="stylesheet"; l.href=fontURL(f); document.head.appendChild(l); };
 
 async function start(){
+ if (window.__preview) return;
  let B, D;
  try {
   [B, D] = await Promise.all(["content/brand.json","content/manual.json"].map(u=>fetch(u,{cache:"no-store"}).then(r=>{if(!r.ok)throw r.status;return r.json()})));
  } catch(e) {
+  if (window.__preview) return;
   document.getElementById("chapters").innerHTML = `<p style="padding:60px">Contenuti non trovati (content/brand.json, content/manual.json). Apri il sito da GitHub Pages o da un server locale, non con doppio clic sul file.</p>`;
   return;
  }
+ render(B,D,true);
+}
+
+/* Anteprima dal pannello: il pannello invia brand, tavole e immagini non ancora pubblicate */
+window.__media = {};
+const media = p => window.__media[p] || p;
+addEventListener("message", e=>{
+ const m = e.data||{};
+ if (m.type!=="manuale-preview") return;
+ window.__preview = true; window.__media = m.media||{};
+ render(m.brand, m.manual, false);
+ if (m.goto) { const el=document.getElementById(m.goto); if(el){document.documentElement.style.scrollBehavior="auto";scrollTo(0,el.getBoundingClientRect().top+scrollY);document.documentElement.style.scrollBehavior="";} }
+});
+if (new URLSearchParams(location.search).has("preview")) { window.__preview = true; parent.postMessage({type:"manuale-ready"},"*"); }
+
+function render(B,D,first){
  const r=document.documentElement.style;
  r.setProperty("--primary",B.primary||"#000");r.setProperty("--side-bg",B.sidebar||"#000");r.setProperty("--side-ink",B.sidebarText||"#fff");
  r.setProperty("--font",`"${B.font||"Montserrat"}",system-ui,sans-serif`);
  loadFont(B.font||"Montserrat");
  const name = B.name||"Brand";
- const logoHTML = src => src ? `<img src="${esc(src)}" alt="${esc(name)}">` : `<span>${esc(name.toLowerCase())}</span><span class="mark">${esc(name[0])}</span>`;
+ const logoHTML = src => src ? `<img src="${esc(media(src))}" alt="${esc(name)}">` : `<span>${esc(name.toLowerCase())}</span><span class="mark">${esc(name[0])}</span>`;
  document.title = `${name} · Manuale di identità visiva`;
  document.querySelectorAll('[data-logo="pos"]').forEach(e=>e.innerHTML=logoHTML(B.logo));
  document.querySelectorAll('[data-logo="neg"]').forEach(e=>e.innerHTML=logoHTML(B.logoNegative||B.logo));
@@ -158,7 +176,7 @@ async function start(){
   : `<details data-k="${esc(c.letter)}"><summary>${esc(c.letter)}. ${esc(c.title)}</summary><ul>${(c.tavole||[]).map(t=>`<li><a href="#${t.code}" data-id="${t.code}">${lab(t.code)} ${esc(t.title)}</a></li>`).join("")}</ul></details>`).join("");
 
  const art = t => {
-  if (t.image) return `<img src="${esc(t.image)}" alt="${esc(lab(t.code)+" "+t.title)}" loading="lazy">`;
+  if (t.image) return `<img src="${esc(media(t.image))}" alt="${esc(lab(t.code)+" "+t.title)}" loading="lazy">`;
   if (t.colors?.length) return `<div class="sw">${t.colors.map(c=>`<div><i style="background:${esc(c.hex)}"></i><b>${esc(c.name)}</b>${esc(c.hex)}<br>${esc(c.values)}</div>`).join("")}</div>`;
   if (t.font) { loadFont(t.font); return `<div class="stype" style="font-family:'${esc(t.font)}',sans-serif">Aa Bb Cc Dd Ee Ff<br>0123456789<small>${esc(t.font)}</small></div>`; }
   return `<div class="tav"><div><b>${lab(t.code)}</b>${esc(t.title)}<br>tavola da inserire</div></div>`;
@@ -196,7 +214,7 @@ async function start(){
  const upd=()=>{const y=scrollY+innerHeight/2;let k=0;secs.forEach((e,i)=>{if(e&&e.offsetTop<=y)k=i});dots.forEach((d,i)=>d.classList.toggle("on",i===k));
   const el=document.elementFromPoint(innerWidth-24,innerHeight/2)?.closest(".sec.dark,.sec.primary");dotsEl.classList.toggle("inv",!!el)};
  addEventListener("scroll",upd,{passive:true});upd();
- if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+ if (first && location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }
 
 const side = document.getElementById("side"), burger = document.getElementById("burger");
