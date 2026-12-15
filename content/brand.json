@@ -6,5 +6,9 @@
   "sidebarText": "#FFFFFF",
   "font": "Montserrat",
   "logo": "uploads/marchio.png",
-  "coverStyle": "disco"
+  "coverStyle": "disco",
+  "homeBg": "immagine",
+  "homeImage": "uploads/screensaver2.jpg",
+  "homeText": "bianco",
+  "homeLogo": "nessuno"
 }
