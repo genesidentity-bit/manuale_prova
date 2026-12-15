@@ -474,7 +474,8 @@
           }
         ],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Busta a sacco",
@@ -501,7 +502,8 @@
           }
         ],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Cartoncino",
@@ -524,34 +526,8 @@
           }
         ],
         "colors": [],
-        "font": ""
-      },
-      {
-        "title": "Cover fax",
-        "text": "",
-        "image": "uploads/elmeg/C08.png",
-        "download": "uploads/elmeg/C08_fax_cover.zip",
-        "background": "bianco",
-        "specs": [
-          {
-            "label": "Formato",
-            "value": "A4"
-          },
-          {
-            "label": "Base logo",
-            "value": "43 mm"
-          },
-          {
-            "label": "Stampa",
-            "value": "1 colore (nero)"
-          },
-          {
-            "label": "Testi",
-            "value": "Gotham Rounded Book 13 pt, Light 10 pt · Calibri Light nei modelli Word"
-          }
-        ],
-        "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Biglietto da visita",
@@ -578,7 +554,8 @@
           }
         ],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Badge dipendente",
@@ -605,7 +582,8 @@
           }
         ],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Badge ospite",
@@ -632,7 +610,8 @@
           }
         ],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Laccetto porta badge",
@@ -655,7 +634,8 @@
           }
         ],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "PowerPoint istituzionale",
@@ -726,7 +706,8 @@
           }
         ],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Interno blocco note righe",
@@ -757,7 +738,8 @@
           }
         ],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Copertina blocco note carta millimetrata",
@@ -767,7 +749,8 @@
         "background": "bianco",
         "specs": [],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Interno blocco note carta millimetrata",
@@ -798,7 +781,8 @@
           }
         ],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Cartellina",
@@ -847,7 +831,8 @@
         "background": "bianco",
         "specs": [],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Documento di avanzamento",
@@ -911,17 +896,19 @@
           }
         ],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Documento di trasporto",
-        "text": "Specifiche come C.25.",
+        "text": "Specifiche come C.24.",
         "image": "uploads/elmeg/C26.png",
         "download": "uploads/elmeg/C26_nota_credito.zip",
         "background": "bianco",
         "specs": [],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Nota di credito",
@@ -931,7 +918,8 @@
         "background": "bianco",
         "specs": [],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       }
     ]
   },
@@ -1041,7 +1029,8 @@
           }
         ],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Targa esterna",
@@ -1098,7 +1087,8 @@
           }
         ],
         "colors": [],
-        "font": ""
+        "font": "",
+        "shadow": true
       },
       {
         "title": "Veicolo da trasporto",
