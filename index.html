@@ -31,7 +31,10 @@ a{color:inherit;text-decoration:none}
 .nav summary::after{content:"+";font-weight:400}
 .nav details[open] summary::after{content:"–"}
 .nav ul{list-style:none;margin:0 0 8px;padding:0 0 0 2px}
-.nav li a{display:block;font-size:12px;padding:5px 0;opacity:.7}
+.nav li a{display:block;font-size:12px;padding:5px 0}
+/* voci non attive: bianco retinato; voce attiva: rossa piena */
+.nav>a,.nav summary,.nav li a{color:#fff;opacity:.4;transition:opacity .2s,color .2s}
+.nav>a:hover,.nav summary:hover,.nav li a:hover{opacity:1}
 .nav a:hover,.nav summary:hover,.nav .on,.nav details.on>summary{color:var(--primary);opacity:1}
 .nav li a,.nav details>summary{position:relative}
 .nav li a.on::before,.nav details.on>summary::before{content:"";position:absolute;left:-18px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--primary)}
@@ -150,8 +153,8 @@ async function start(){
  const lab = c => c[0]+"."+c.slice(1);
  const isDL = c => /^download$/i.test(c.title);
 
- document.getElementById("nav").innerHTML = `<a href="#home">Home</a>` + D.map(c=> isDL(c)
-  ? `<a href="#chap-${esc(c.letter)}">${esc(c.title)}</a>`
+ document.getElementById("nav").innerHTML = `<a href="#home" data-id="home">Home</a>` + D.map(c=> isDL(c)
+  ? `<a href="#chap-${esc(c.letter)}" data-id="chap-${esc(c.letter)}">${esc(c.title)}</a>`
   : `<details data-k="${esc(c.letter)}"><summary>${esc(c.letter)}. ${esc(c.title)}</summary><ul>${(c.tavole||[]).map(t=>`<li><a href="#${t.code}" data-id="${t.code}">${lab(t.code)} ${esc(t.title)}</a></li>`).join("")}</ul></details>`).join("");
 
  const art = t => {
@@ -183,9 +186,9 @@ async function start(){
   document.getElementById("chap-"+d.dataset.k)?.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});
   history.replaceState(null,"","#chap-"+d.dataset.k);
  }));
- const links = [...document.querySelectorAll(".nav li a")], dets=[...document.querySelectorAll(".nav details")];
+ const links = [...document.querySelectorAll(".nav li a,.nav>a")], dets=[...document.querySelectorAll(".nav details")];
  const io = new IntersectionObserver(es=>{es.forEach(en=>{if(!en.isIntersecting)return;const id=en.target.id;links.forEach(l=>l.classList.toggle("on",l.dataset.id===id));dets.forEach(d=>d.classList.toggle("on",id.startsWith(d.dataset.k)||id==="chap-"+d.dataset.k))})},{rootMargin:"-45% 0px -50% 0px"});
- document.querySelectorAll(".sec[id],section[id^=chap]").forEach(s=>io.observe(s));
+ document.querySelectorAll(".home,.sec[id],section[id^=chap]").forEach(s=>io.observe(s));
  const dotsEl = document.getElementById("dots");
  const targets = [["home","Home"], ...D.map(c=>["chap-"+c.letter, (isDL(c)?"":c.letter+". ")+c.title])];
  dotsEl.innerHTML = targets.map(([id,l])=>`<a href="#${esc(id)}" data-t="${esc(id)}"><i></i><span>${esc(l)}</span></a>`).join("");
