@@ -1,9 +1,10 @@
 {
   "name": "Prova",
   "title": "manuale di identità visiva",
-  "primary": "#FFFFFF",
+  "primary": "#184382",
   "sidebar": "#184382",
   "sidebarText": "#FFFFFF",
   "font": "Montserrat",
-  "logo": "uploads/marchio.png"
+  "logo": "uploads/marchio.png",
+  "coverStyle": "pieno"
 }
