@@ -124,6 +124,8 @@ main{margin-left:var(--side)}
 <script>
 {
 const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+/* testo: **grassetto**, *corsivo*, a capo */
+const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/gs,"<strong>$1</strong>").replace(/(^|[^*])\*(?!\s)(.+?)\*(?!\*)/gs,"$1<em>$2</em>").replace(/\n/g,"<br>");
 const cloud = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.5a4 4 0 0 1-.5 8.5"/><path d="M12 12v8m-3-3 3 3 3-3"/></svg>`;
 const fontURL = f => "https://fonts.googleapis.com/css2?family="+encodeURIComponent(f).replace(/%20/g,"+")+":ital,wght@0,400;0,600;0,700;1,400&display=swap";
 const loadFont = f => { if(!f) return; const l=document.createElement("link"); l.rel="stylesheet"; l.href=fontURL(f); document.head.appendChild(l); };
@@ -185,14 +187,14 @@ function render(B,D,first){
  const block = t => `<article class="sec ${bgc[t.background]||""}" id="${t.code}">
    <div class="art">${art(t)}</div>
    <div><h3>${lab(t.code)} ${esc(t.title)}</h3>
-   ${t.text?`<p>${esc(t.text).replace(/\n/g,"<br>")}</p>`:""}
+   ${t.text?`<p>${fmt(t.text)}</p>`:""}
    ${t.specs?.length?`<dl class="spec">${t.specs.map(s=>`<dt>${esc(s.label)}</dt><dd>${esc(s.value)}</dd>`).join("")}</dl>`:""}
    ${t.download?`<a class="dl" href="${esc(t.download)}" download>${cloud}Download</a>`:""}
    </div></article>`;
 
  document.getElementById("chapters").innerHTML = D.map(c=>`<section id="chap-${esc(c.letter)}">
   <div class="cover"><h2>${isDL(c)?"":esc(c.letter)+". "}${esc(c.title)}</h2></div>
-  ${c.intro?`<article class="sec"><div class="art"></div><div><p>${esc(c.intro)}</p></div></article>`:""}
+  ${c.intro?`<article class="sec"><div class="art"></div><div><p>${fmt(c.intro)}</p></div></article>`:""}
   ${(c.tavole||[]).map(block).join("")}</section>`).join("");
 
  // clic sul nome del capitolo: apre il sottomenu e porta alla copertina
