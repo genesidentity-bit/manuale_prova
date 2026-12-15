@@ -174,6 +174,15 @@ async function start(){
   ${c.intro?`<article class="sec"><div class="art"></div><div><p>${esc(c.intro)}</p></div></article>`:""}
   ${(c.tavole||[]).map(block).join("")}</section>`).join("");
 
+ // clic sul nome del capitolo: apre il sottomenu e porta alla copertina
+ document.querySelectorAll(".nav details>summary").forEach(sm=>sm.addEventListener("click",e=>{
+  e.preventDefault();
+  const d=sm.parentElement;
+  document.querySelectorAll(".nav details").forEach(x=>{if(x!==d)x.open=false});
+  d.open=true;
+  document.getElementById("chap-"+d.dataset.k)?.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});
+  history.replaceState(null,"","#chap-"+d.dataset.k);
+ }));
  const links = [...document.querySelectorAll(".nav li a")], dets=[...document.querySelectorAll(".nav details")];
  const io = new IntersectionObserver(es=>{es.forEach(en=>{if(!en.isIntersecting)return;const id=en.target.id;links.forEach(l=>l.classList.toggle("on",l.dataset.id===id));dets.forEach(d=>d.classList.toggle("on",id.startsWith(d.dataset.k)||id==="chap-"+d.dataset.k))})},{rootMargin:"-45% 0px -50% 0px"});
  document.querySelectorAll(".sec[id],section[id^=chap]").forEach(s=>io.observe(s));
