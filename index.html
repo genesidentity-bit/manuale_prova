@@ -183,7 +183,7 @@ async function start(){
   const d=sm.parentElement;
   document.querySelectorAll(".nav details").forEach(x=>{if(x!==d)x.open=false});
   d.open=true;
-  document.getElementById("chap-"+d.dataset.k)?.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});
+  window.animTo?.(document.getElementById("chap-"+d.dataset.k));
   history.replaceState(null,"","#chap-"+d.dataset.k);
  }));
  const links = [...document.querySelectorAll(".nav li a,.nav>a")], dets=[...document.querySelectorAll(".nav details")];
@@ -203,6 +203,34 @@ const side = document.getElementById("side"), burger = document.getElementById("
 burger.addEventListener("click",()=>{const o=side.classList.toggle("open");burger.setAttribute("aria-expanded",o)});
 side.addEventListener("click",e=>{if(e.target.closest("a")){side.classList.remove("open");burger.setAttribute("aria-expanded",false)}});
 start();
+
+/* Clic su menu, pallini e logo: scorrimento animato di 1,5 s con partenza e arrivo morbidi */
+(()=>{
+ const still = matchMedia("(prefers-reduced-motion:reduce)");
+ const ease = x => x<.5 ? 4*x*x*x : 1-Math.pow(-2*x+2,3)/2;
+ window.animTo = (el, dur=1500) => {
+  if (!el) return;
+  const from = scrollY, to = el.getBoundingClientRect().top + scrollY, d = still.matches ? 0 : dur;
+  const root = document.documentElement; root.style.scrollBehavior = "auto"; window.animBusy = true;
+  const t0 = performance.now();
+  const step = now => {
+   const k = d ? Math.min(1,(now-t0)/d) : 1;
+   scrollTo(0, from + (to-from)*ease(k));
+   if (k<1) requestAnimationFrame(step);
+   else { root.style.scrollBehavior = ""; setTimeout(()=>window.animBusy=false, 300); }
+  };
+  requestAnimationFrame(step);
+ };
+ document.addEventListener("click", e=>{
+  const a = e.target.closest('.nav a[href^="#"], .dots a[href^="#"], .logo[href^="#"]');
+  if (!a) return;
+  const el = document.getElementById(a.getAttribute("href").slice(1));
+  if (!el) return;
+  e.preventDefault();
+  history.replaceState(null,"",a.getAttribute("href"));
+  animTo(el);
+ });
+})();
 
 /* Scorrimento a schermate: rotella, frecce e PagSu/PagGiù portano alla schermata successiva (solo desktop) */
 (()=>{
@@ -234,7 +262,7 @@ start();
  };
  addEventListener("wheel", e=>{
   if (!desk.matches || e.ctrlKey) return;
-  if (lock) { e.preventDefault(); return; }
+  if (lock || window.animBusy) { e.preventDefault(); return; }
   acc += e.deltaY; clearTimeout(t); t = setTimeout(()=>acc=0, 200);
   if (Math.abs(acc) < 30) { e.preventDefault(); return; }
   if (go(Math.sign(acc))) e.preventDefault();
