@@ -75,7 +75,7 @@ main{margin-left:var(--side)}
 /* copertine dei capitoli: stile scelto nel brand (pieno, disco, immagine) */
 .cover{min-height:100vh;position:relative;overflow:hidden;display:flex;align-items:center;padding:0 clamp(24px,7vw,100px);color:#fff}
 .cover h2{position:relative;font-size:36px;line-height:42px;font-weight:400;margin:0;white-space:nowrap}
-[data-cover=pieno] .cover{background:var(--primary);margin-right:40px}
+[data-cover=pieno] .cover{background:var(--primary)}
 [data-cover=pieno] .cover h2{white-space:normal;max-width:6.5em}
 [data-cover=disco] .cover::before{content:"";position:absolute;width:min(130vh,95vw);aspect-ratio:1;border-radius:50%;background:var(--primary);left:calc(-1 * min(30vh,22vw));top:50%;transform:translateY(-50%)}
 [data-cover=immagine] .cover{background:#f2f2f2 var(--cover-img,none) center/cover no-repeat;color:var(--cover-ink,#fff)}
@@ -126,7 +126,7 @@ main{margin-left:var(--side)}
 .dots a:hover i{border-color:var(--primary)}
 .dots a span{position:absolute;right:34px;white-space:nowrap;font-size:12px;background:#000;color:#fff;padding:4px 10px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .2s}
 .dots a:hover span,.dots a:focus-visible span{opacity:1}
-.dots.inv a i{border-color:#fff}
+.dots.inv a i{border-color:#fff}.dots.inv a.on i{background:#fff;border-color:#fff}
 @media(max-width:1000px){.dots{display:none}}
 </style>
 <div id="chapters"></div>
@@ -175,6 +175,7 @@ function render(B,D,first){
  document.body.dataset.cover = B.coverStyle || "disco";
  r.setProperty("--cover-img", B.coverImage ? `url("${media(B.coverImage)}")` : "none");
  r.setProperty("--cover-ink", B.coverText==="nero" ? "#000" : "#fff");
+ document.body.dataset.cink = B.coverText==="nero" ? "nero" : "bianco";
  loadFont(B.font||"Montserrat");
  const name = B.name||"Brand";
  const logoHTML = src => src ? `<img src="${esc(media(src))}" alt="${esc(name)}">` : `<span>${esc(name.toLowerCase())}</span><span class="mark">${esc(name[0])}</span>`;
@@ -240,7 +241,7 @@ function render(B,D,first){
  dotsEl.innerHTML = targets.map(([id,l])=>`<a href="#${esc(id)}" data-t="${esc(id)}"><i></i><span>${esc(l)}</span></a>`).join("");
  const dots=[...dotsEl.querySelectorAll("a")], secs=targets.map(([id])=>document.getElementById(id));
  const upd=()=>{const y=scrollY+innerHeight/2;let k=0;secs.forEach((e,i)=>{if(e&&e.offsetTop<=y)k=i});dots.forEach((d,i)=>d.classList.toggle("on",i===k));
-  const el=document.elementFromPoint(innerWidth-24,innerHeight/2)?.closest(".sec.dark,.sec.primary");dotsEl.classList.toggle("inv",!!el)};
+  const mid=innerHeight/2, el=[...document.querySelectorAll(".cover,.sec")].find(x=>{const r=x.getBoundingClientRect();return r.top<=mid&&r.bottom>=mid}), inv=el&&el.matches(".sec.dark,.sec.primary,[data-cover=pieno] .cover,[data-cover=immagine][data-cink=bianco] .cover");dotsEl.classList.toggle("inv",!!inv)};
  addEventListener("scroll",upd,{passive:true});upd();
  if (first && location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }
