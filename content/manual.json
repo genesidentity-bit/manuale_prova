@@ -1,237 +1,1212 @@
 [
   {
-    "letter": "B",
-    "title": "Core branding",
+    "letter": "A",
+    "title": "Piattaforma del brand",
+    "intro": "",
     "tavole": [
       {
-        "title": "Marchio",
-        "text": "Il marchio Elmeg è composto da una “e” che, con un movimento fluido, genera una fascia che si avvolge in un abbraccio in coerenza con la filosofia aziendale, “Shaping together“.",
-        "image": "uploads/marchio.png",
+        "title": "Brand platform",
+        "text": "L'insieme degli elementi immateriali che rendono Elmeg riconoscibile e guidano ogni scelta: valori, essenza, carattere, tono di voce e posizionamento.",
+        "image": "",
         "download": "",
         "background": "bianco",
         "specs": [],
-        "colors": []
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Valori chiave",
+        "text": "I principi in cui Elmeg crede e che orientano il modo di lavorare, con il cliente e tra le persone.",
+        "image": "",
+        "download": "",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Ascolto",
+            "value": "Si comincia sempre da un ascolto."
+          },
+          {
+            "label": "Condivisione",
+            "value": "Una forma sola non ha un solo autore."
+          },
+          {
+            "label": "Affinamento",
+            "value": "Ogni passaggio porta alla forma."
+          },
+          {
+            "label": "Competenza",
+            "value": "Ogni pezzo rispetta chi lo ha pensato."
+          },
+          {
+            "label": "Fiducia",
+            "value": "Frase da definire."
+          },
+          {
+            "label": "Impegno",
+            "value": "La forma di un lavoro comune."
+          },
+          {
+            "label": "Cura",
+            "value": "Frase da definire."
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Essenza",
+        "text": "Un'energia di famiglia: dinamismo, miglioramento continuo, rispetto reciproco e responsabilità. È anche la promessa industriale fatta al cliente.",
+        "image": "",
+        "download": "",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Carattere",
+        "text": "L'artista-inventore del Rinascimento: mani esperte e visione. Il saper fare pratico unito alla creatività.",
+        "image": "",
+        "download": "",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Tono di voce",
+        "text": "Sicuro, chiaro, familiare. Deciso ma aperto al dialogo, senza fronzoli, caldo nello stile.",
+        "image": "",
+        "download": "",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Posizionamento",
+        "text": "Il brand si colloca su due assi: autenticità (coerenza con ciò che Elmeg è davvero) e originalità (differenza dai concorrenti).",
+        "image": "",
+        "download": "uploads/elmeg/A06_statement.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Visione",
+        "text": "Innovare ogni giorno il know-how nella trasformazione delle materie plastiche, per essere il partner di riferimento in un mercato automotive in continua evoluzione.",
+        "image": "",
+        "download": "uploads/elmeg/A07_vision.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Missione",
+        "text": "Le azioni e i principi con cui Elmeg raggiunge i risultati di breve e medio periodo, verso gli obiettivi di lungo periodo.",
+        "image": "",
+        "download": "uploads/elmeg/A08_mission.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Pay-off",
+        "text": "La sintesi del posizionamento che accompagna il marchio. Non descrive la produzione: racconta un modo di lavorare.\n**Shaping together**",
+        "image": "",
+        "download": "",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Claim",
+        "text": "Frase breve che esprime la promessa strategica. A differenza del pay-off può cambiare per canale o contesto.",
+        "image": "",
+        "download": "",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      }
+    ]
+  },
+  {
+    "letter": "B",
+    "title": "Core Branding",
+    "intro": "",
+    "tavole": [
+      {
+        "title": "Marchio",
+        "text": "Una «e» che si chiude in un nastro: il segno della filosofia Shaping together.",
+        "image": "uploads/elmeg/B01.png",
+        "download": "uploads/elmeg/B01_marchio.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Logo",
+        "text": "Il logotipo è un Gotham Rounded personalizzato. Sempre con il marchio, in nero (bianco in negativo). Non va mai modificato.",
+        "image": "uploads/elmeg/B02.png",
+        "download": "uploads/elmeg/B02_logo.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
       },
       {
         "title": "Versione positiva",
-        "text": "La versione principale a colori.",
+        "text": "La versione principale a colori, in due impaginazioni: a bandiera o a epigrafe. In stampa: nero + PMS 186 C.",
+        "image": "uploads/elmeg/B03.png",
+        "download": "uploads/elmeg/B03_versione_positiva.zip",
         "background": "bianco",
         "specs": [],
-        "colors": []
+        "colors": [],
+        "font": ""
       },
       {
         "title": "Versione monocromatica",
-        "text": "Per la stampa a un colore.",
+        "text": "Solo nero. Da usare unicamente quando la stampa è a un colore.",
+        "image": "uploads/elmeg/B04.png",
+        "download": "uploads/elmeg/B04_versione_monocromatica.zip",
         "background": "bianco",
         "specs": [],
-        "colors": []
+        "colors": [],
+        "font": ""
       },
       {
         "title": "Versione al tratto",
         "text": "Per incisione, timbratura e tecniche simili.",
+        "image": "uploads/elmeg/B05.png",
+        "download": "uploads/elmeg/B05_versione_tratto_nero.zip",
         "background": "bianco",
         "specs": [],
-        "colors": []
+        "colors": [],
+        "font": ""
       },
       {
         "title": "Versione al tratto negativa",
-        "text": "Per fondi scuri.",
+        "text": "Per fondi scuri. Si ricava dalla versione B.05.",
+        "image": "uploads/elmeg/B06.png",
+        "download": "uploads/elmeg/B06_versione_tratto_negativa.zip",
         "background": "nero",
         "specs": [],
-        "colors": []
+        "colors": [],
+        "font": ""
       },
       {
         "title": "Negativa su fondo colore o fotografico",
-        "text": "Uso su fondi colorati o foto.",
-        "background": "bianco",
+        "text": "Su fondi colorati o fotografici si usa la versione al tratto in negativo.",
+        "image": "uploads/elmeg/B07.png",
+        "download": "uploads/elmeg/B07_versione_fondocolore.zip",
+        "background": "colore",
         "specs": [],
-        "colors": []
+        "colors": [],
+        "font": ""
       },
       {
         "title": "Tecniche speciali",
-        "text": "Secco, vetro acidato, metallo, legno, pelle.",
+        "text": "Secco, vetro acidato, alluminio serigrafato, legno, metallo, pelle: sempre con la versione al tratto.",
+        "image": "uploads/elmeg/B08.png",
+        "download": "uploads/elmeg/B08_versione_speciale.zip",
         "background": "bianco",
         "specs": [],
-        "colors": []
+        "colors": [],
+        "font": ""
       },
       {
         "title": "Marchio-logo e pay-off",
-        "text": "Posizione fissa del pay-off.",
+        "text": "Il marchio-logo si usa da solo o con il pay-off Shaping together, in posizione fissa.",
+        "image": "uploads/elmeg/B09.png",
+        "download": "uploads/elmeg/B09_payoff.zip",
         "background": "bianco",
         "specs": [],
-        "colors": []
+        "colors": [],
+        "font": ""
       },
       {
         "title": "Griglia",
-        "text": "La griglia di costruzione del marchio.",
+        "text": "Una griglia modulare definisce la posizione di ogni elemento del marchio.",
+        "image": "",
+        "download": "",
         "background": "bianco",
         "specs": [],
-        "colors": []
+        "colors": [],
+        "font": ""
       },
       {
-        "title": "Area di rispetto",
-        "text": "Spazio libero minimo e allineamenti del testo.",
+        "title": "Area di rispetto e allineamento tipografico",
+        "text": "Uno spazio minimo libero attorno al marchio e due possibili allineamenti del testo.",
+        "image": "",
+        "download": "",
         "background": "bianco",
         "specs": [],
-        "colors": []
+        "colors": [],
+        "font": ""
       },
       {
         "title": "Combinazione con altri marchi",
-        "text": "Regole per affiancare altri marchi.",
-        "image": "uploads/B12 Combinazione con altri marchi.jpg",
+        "text": "Regole per affiancare il marchio ad altri marchi. Con marchi fotografici: fondo bianco.",
+        "image": "",
+        "download": "",
         "background": "bianco",
         "specs": [],
-        "colors": []
+        "colors": [],
+        "font": ""
       },
       {
         "title": "Dimensione minima",
+        "text": "Il marchio resta leggibile anche piccolo, ma si raccomanda una base minima.",
+        "image": "",
+        "download": "",
         "background": "bianco",
         "specs": [
           {
-            "label": "Stampa",
-            "value": "— mm"
+            "label": "Base minima stampa",
+            "value": "da definire"
           },
           {
-            "label": "Digitale",
-            "value": "— px"
+            "label": "Base minima digitale",
+            "value": "da definire"
           }
         ],
-        "colors": []
+        "colors": [],
+        "font": ""
       },
       {
-        "title": "Elemento grafico",
-        "text": "Il segno grafico ricavato dal marchio.",
+        "title": "Flash del marchio",
+        "text": "Il marchio diventa segno grafico, intero o parziale, nelle sfumature dei colori complementari.",
+        "image": "uploads/elmeg/B14.png",
+        "download": "uploads/elmeg/B14_flash.zip",
         "background": "bianco",
         "specs": [],
-        "colors": []
+        "colors": [],
+        "font": ""
       },
       {
         "title": "Carattere istituzionale",
-        "text": "Il font principale.",
-        "background": "colore",
-        "font": "Montserrat",
+        "text": "Gotham Rounded, in tutti i pesi previsti. Sul web: Nunito (Google Fonts).",
+        "image": "",
+        "download": "",
+        "background": "bianco",
         "specs": [],
-        "colors": []
+        "colors": [],
+        "font": ""
       },
       {
         "title": "Carattere complementare",
-        "text": "Il font per Office.",
-        "background": "colore",
-        "font": "Arial",
+        "text": "Calibri sostituisce il carattere istituzionale in PowerPoint, Word e applicazioni d'ufficio.",
+        "image": "",
+        "download": "",
+        "background": "bianco",
         "specs": [],
-        "colors": []
+        "colors": [],
+        "font": ""
       },
       {
         "title": "Colori istituzionali",
-        "text": "I colori di base.",
+        "text": "Rosso Elmeg e Nero Elmeg sono i colori di base.",
+        "image": "",
+        "download": "",
         "background": "bianco",
+        "specs": [],
         "colors": [
           {
-            "name": "Colore primario",
+            "name": "Rosso Elmeg",
             "hex": "#CF102D",
-            "values": "PMS · CMYK · RGB"
+            "values": "PMS 186 C · HTML #CF102D"
           },
           {
-            "name": "Colore secondario",
+            "name": "Nero Elmeg",
             "hex": "#000000",
-            "values": "PMS · CMYK · RGB"
+            "values": "Valori da inserire"
           }
         ],
-        "specs": []
+        "font": ""
       },
       {
         "title": "Colori complementari",
-        "text": "La palette di supporto.",
+        "text": "Dieci colori, usati come gamme sfumate per il flash del marchio.",
+        "image": "",
+        "download": "",
         "background": "bianco",
-        "colors": [
-          {
-            "name": "Colore 1",
-            "hex": "#EEEEEE",
-            "values": "CMYK · RGB"
-          },
-          {
-            "name": "Colore 2",
-            "hex": "#EEEEEE",
-            "values": "CMYK · RGB"
-          },
-          {
-            "name": "Colore 3",
-            "hex": "#EEEEEE",
-            "values": "CMYK · RGB"
-          },
-          {
-            "name": "Colore 4",
-            "hex": "#EEEEEE",
-            "values": "CMYK · RGB"
-          }
-        ],
-        "specs": []
+        "specs": [],
+        "colors": [],
+        "font": ""
       },
       {
         "title": "Errori da evitare",
         "text": "Esempi di uso scorretto. Usare sempre i file originali.",
+        "image": "",
+        "download": "",
         "background": "bianco",
         "specs": [],
-        "colors": []
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Elmeg Serbia",
+        "text": "Il marchio declinato per la consociata.",
+        "image": "uploads/elmeg/B20.png",
+        "download": "uploads/elmeg/B20_elmeg_serbia.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Elmeg Iberica",
+        "text": "Il marchio declinato per la consociata.",
+        "image": "uploads/elmeg/B21.png",
+        "download": "uploads/elmeg/B21_elmeg_iberica.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
       }
     ]
   },
   {
     "letter": "C",
-    "title": "Corporate brand",
-    "intro": "Tutte le misure sono in millimetri, i corpi in punti.",
+    "title": "Corporate Brand",
+    "intro": "Carta Fedrigoni Splendorgel Extrawhite. Stampa nero + PMS 186 C, salvo dove indicato quadricromia. Misure in mm, corpi in pt.",
     "tavole": [
       {
-        "title": "Carta intestata",
+        "title": "Carta intestata primo foglio",
+        "text": "",
+        "image": "uploads/elmeg/C01.png",
+        "download": "uploads/elmeg/C01_carta_intestata.zip",
         "background": "bianco",
         "specs": [
           {
             "label": "Formato",
-            "value": "A4 (210×297)"
+            "value": "A4"
           },
           {
-            "label": "Marchio-logo",
-            "value": "Base — mm"
+            "label": "Base logo",
+            "value": "43 mm"
           },
           {
-            "label": "Stampa",
-            "value": "—"
+            "label": "Carta",
+            "value": "115 g/m²"
           },
           {
-            "label": "Supporto",
-            "value": "—"
+            "label": "Testi",
+            "value": "Gotham Rounded Medium e Light 6,5/8,5 pt"
           }
         ],
-        "colors": []
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Carta intestata primo foglio · lettera tipo",
+        "text": "Esempio di lettera impaginata. Specifiche come C.01.",
+        "image": "",
+        "download": "",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Carta intestata segue foglio",
+        "text": "",
+        "image": "uploads/elmeg/C03.png",
+        "download": "uploads/elmeg/C03_segue_foglio.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato",
+            "value": "A4"
+          },
+          {
+            "label": "Base logo",
+            "value": "43 mm"
+          },
+          {
+            "label": "Carta",
+            "value": "115 g/m²"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Carta intestata segue foglio · lettera tipo",
+        "text": "Esempio di lettera impaginata. Specifiche come C.03.",
+        "image": "",
+        "download": "",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
       },
       {
         "title": "Busta commerciale",
+        "text": "",
+        "image": "uploads/elmeg/C05.png",
+        "download": "uploads/elmeg/C05_busta_commerciale.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato chiuso",
+            "value": "230 × 110 mm"
+          },
+          {
+            "label": "Base logo",
+            "value": "43 mm"
+          },
+          {
+            "label": "Carta",
+            "value": "115 g/m²"
+          },
+          {
+            "label": "Testi",
+            "value": "Gotham Rounded 6,5/8,5 pt"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Busta a sacco",
+        "text": "",
+        "image": "uploads/elmeg/C06.png",
+        "download": "uploads/elmeg/C06_busta_sacco.zip",
         "background": "bianco",
         "specs": [
           {
             "label": "Formato",
-            "value": "230×110"
+            "value": "324 × 229 mm"
+          },
+          {
+            "label": "Base logo",
+            "value": "50 mm"
+          },
+          {
+            "label": "Carta",
+            "value": "115 g/m²"
+          },
+          {
+            "label": "Testi",
+            "value": "Gotham Rounded 7,5/9,5 pt"
           }
         ],
-        "colors": []
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Cartoncino",
+        "text": "",
+        "image": "uploads/elmeg/C07.png",
+        "download": "uploads/elmeg/C07_cartoncino.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato",
+            "value": "210 × 105 mm"
+          },
+          {
+            "label": "Base logo",
+            "value": "43 mm"
+          },
+          {
+            "label": "Carta",
+            "value": "300 g/m²"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Cover fax",
+        "text": "",
+        "image": "uploads/elmeg/C08.png",
+        "download": "uploads/elmeg/C08_fax_cover.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato",
+            "value": "A4"
+          },
+          {
+            "label": "Base logo",
+            "value": "43 mm"
+          },
+          {
+            "label": "Stampa",
+            "value": "1 colore (nero)"
+          },
+          {
+            "label": "Testi",
+            "value": "Gotham Rounded Book 13 pt, Light 10 pt · Calibri Light nei modelli Word"
+          }
+        ],
+        "colors": [],
+        "font": ""
       },
       {
         "title": "Biglietto da visita",
+        "text": "",
+        "image": "uploads/elmeg/C09.png",
+        "download": "uploads/elmeg/C09_biglietti_da_visita.zip",
         "background": "bianco",
         "specs": [
           {
             "label": "Formato",
-            "value": "85×55"
+            "value": "85 × 55 mm"
+          },
+          {
+            "label": "Base logo",
+            "value": "40 mm"
+          },
+          {
+            "label": "Carta",
+            "value": "300 g/m²"
+          },
+          {
+            "label": "Testi",
+            "value": "Gotham Rounded Medium e Light 7–13 pt"
           }
         ],
-        "colors": []
+        "colors": [],
+        "font": ""
       },
       {
-        "title": "Presentazione PowerPoint",
-        "text": "Modello pronto. Non cambiare font, corpi e colori.",
+        "title": "Badge dipendente",
+        "text": "",
+        "image": "uploads/elmeg/C10.png",
+        "download": "uploads/elmeg/C10_badge_dipendente.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato",
+            "value": "85 × 55 mm"
+          },
+          {
+            "label": "Base logo",
+            "value": "40 mm"
+          },
+          {
+            "label": "Stampa",
+            "value": "Quadricromia"
+          },
+          {
+            "label": "Testi",
+            "value": "Gotham Rounded Medium e Book 10 pt"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Badge ospite",
+        "text": "",
+        "image": "uploads/elmeg/C11.png",
+        "download": "uploads/elmeg/C11_badge_ospite.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato",
+            "value": "85 × 55 mm"
+          },
+          {
+            "label": "Base logo",
+            "value": "40 mm, negativo"
+          },
+          {
+            "label": "Stampa",
+            "value": "Quadricromia"
+          },
+          {
+            "label": "Testi",
+            "value": "Gotham Rounded Medium 22 pt"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Laccetto porta badge",
+        "text": "",
+        "image": "uploads/elmeg/C12.png",
+        "download": "uploads/elmeg/C12_laccetto_portabadge.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Larghezza consigliata",
+            "value": "20 mm"
+          },
+          {
+            "label": "Base logo",
+            "value": "28 mm"
+          },
+          {
+            "label": "Stampa",
+            "value": "Quadricromia"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "PowerPoint istituzionale",
+        "text": "Modello pronto. Non cambiare font, corpi, posizioni dei testi né usare colori fuori palette.",
+        "image": "uploads/elmeg/C13.png",
+        "download": "uploads/elmeg/C13_powerpoint_istituzionale.zip",
         "background": "bianco",
         "specs": [],
-        "colors": []
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "PowerPoint technical review",
+        "text": "Modello con sezioni colorate per fase operativa. Stesse regole di C.13.",
+        "image": "",
+        "download": "uploads/elmeg/C14_powerpoint_technical_review.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Screensaver e sfondo pc",
+        "text": "Per i computer aziendali.",
+        "image": "uploads/elmeg/C15.png",
+        "download": "uploads/elmeg/C15_screensaver_sfondo.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Firma email",
+        "text": "Da copiare e incollare nel programma di posta.",
+        "image": "uploads/elmeg/C16.png",
+        "download": "uploads/elmeg/C16_firma_email.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Copertina blocco note",
+        "text": "",
+        "image": "uploads/elmeg/C17.png",
+        "download": "uploads/elmeg/C17_copertinabloccorighe.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato",
+            "value": "210 × 320 mm (A4 piegato)"
+          },
+          {
+            "label": "Base logo",
+            "value": "48 mm"
+          },
+          {
+            "label": "Carta",
+            "value": "300 g/m²"
+          },
+          {
+            "label": "Stampa",
+            "value": "Quadricromia"
+          },
+          {
+            "label": "Claim",
+            "value": "Gotham Rounded Book 34 pt"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Interno blocco note righe",
+        "text": "",
+        "image": "uploads/elmeg/C18.png",
+        "download": "uploads/elmeg/C18_internobloccorighe.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato",
+            "value": "A4"
+          },
+          {
+            "label": "Base logo",
+            "value": "43 mm"
+          },
+          {
+            "label": "Carta",
+            "value": "100 g/m²"
+          },
+          {
+            "label": "Righe",
+            "value": "0,2 pt nero"
+          },
+          {
+            "label": "Testi",
+            "value": "Gotham Rounded Light 10 pt"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Copertina blocco note carta millimetrata",
+        "text": "Specifiche come C.17.",
+        "image": "uploads/elmeg/C19.png",
+        "download": "uploads/elmeg/C19_copertinabloccomillimetrata.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Interno blocco note carta millimetrata",
+        "text": "",
+        "image": "uploads/elmeg/C20.png",
+        "download": "uploads/elmeg/C20_internobloccomillimetrata.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato",
+            "value": "A4, circa 50 fogli"
+          },
+          {
+            "label": "Base logo",
+            "value": "43 mm"
+          },
+          {
+            "label": "Carta",
+            "value": "100 g/m²"
+          },
+          {
+            "label": "Griglia",
+            "value": "0,4 pt nero 30% · 0,2 pt nero 15%"
+          },
+          {
+            "label": "Testi",
+            "value": "Gotham Rounded Light 10 pt"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Cartellina",
+        "text": "",
+        "image": "uploads/elmeg/C21.png",
+        "download": "uploads/elmeg/C21_cartellina.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Chiusa",
+            "value": "220 × 310 mm"
+          },
+          {
+            "label": "Aperta",
+            "value": "595 × 430 mm"
+          },
+          {
+            "label": "Alette",
+            "value": "80 mm + 8 mm cordonatura"
+          },
+          {
+            "label": "Dorso",
+            "value": "7 mm"
+          },
+          {
+            "label": "Base logo",
+            "value": "47 mm"
+          },
+          {
+            "label": "Carta",
+            "value": "300 g/m², plastificazione opaca bianca, fustella"
+          },
+          {
+            "label": "Testi",
+            "value": "Gotham Rounded Medium e Light 10/12 pt"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Report",
+        "text": "Modello Word per i verbali di riunione. Font, colori, corpi e allineamenti fissi.",
+        "image": "uploads/elmeg/C22.png",
+        "download": "uploads/elmeg/C22_report.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Documento di avanzamento",
+        "text": "Modello Excel per l'avanzamento progetti, solo filetti orizzontali. Impostazioni fisse.",
+        "image": "",
+        "download": "uploads/elmeg/C23_doc_avanzamento.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Timbri",
+        "text": "",
+        "image": "uploads/elmeg/C24.png",
+        "download": "uploads/elmeg/C24_timbri.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato",
+            "value": "variabile"
+          },
+          {
+            "label": "Base logo",
+            "value": "40 mm"
+          },
+          {
+            "label": "Testi",
+            "value": "Gotham Rounded Book e Light"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Fattura",
+        "text": "",
+        "image": "uploads/elmeg/C25.png",
+        "download": "uploads/elmeg/C25_fattura.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato",
+            "value": "A4"
+          },
+          {
+            "label": "Base logo",
+            "value": "43 mm"
+          },
+          {
+            "label": "Carta",
+            "value": "115 g/m²"
+          },
+          {
+            "label": "Filetti",
+            "value": "0,2 pt · verticali neri, orizzontali rossi"
+          },
+          {
+            "label": "Testi",
+            "value": "Calibri Regular e Bold 6/9 pt"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Documento di trasporto",
+        "text": "Specifiche come C.25.",
+        "image": "uploads/elmeg/C26.png",
+        "download": "uploads/elmeg/C26_nota_credito.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Nota di credito",
+        "text": "Specifiche come C.25.",
+        "image": "uploads/elmeg/C27.png",
+        "download": "uploads/elmeg/C27_bolla_trasporto.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      }
+    ]
+  },
+  {
+    "letter": "D",
+    "title": "Comunicazioni",
+    "intro": "",
+    "tavole": [
+      {
+        "title": "Calendario",
+        "text": "Esempio di realizzazione del calendario annuale.",
+        "image": "",
+        "download": "",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Codice etico",
+        "text": "Esempio di impaginazione del codice etico.",
+        "image": "",
+        "download": "",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      }
+    ]
+  },
+  {
+    "letter": "E",
+    "title": "Marcature",
+    "intro": "",
+    "tavole": [
+      {
+        "title": "Insegna",
+        "text": "",
+        "image": "uploads/elmeg/E01.png",
+        "download": "uploads/elmeg/E01_insegna.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato",
+            "value": "da definire"
+          },
+          {
+            "label": "Logo",
+            "value": "in vinile"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Bandiera",
+        "text": "",
+        "image": "uploads/elmeg/E02.png",
+        "download": "uploads/elmeg/E02_bandiera.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato",
+            "value": "3000 × 2000 mm"
+          },
+          {
+            "label": "Stampa",
+            "value": "Quadricromia su poliestere nautico"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Stendardo",
+        "text": "",
+        "image": "uploads/elmeg/E03.png",
+        "download": "uploads/elmeg/E03_stendardo.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato",
+            "value": "circa 1000 × 2500 mm"
+          },
+          {
+            "label": "Stampa",
+            "value": "Quadricromia su poliestere"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Totem esterno",
+        "text": "",
+        "image": "uploads/elmeg/E04.png",
+        "download": "uploads/elmeg/E04_totemesterno.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato",
+            "value": "1000 × 2600 mm"
+          },
+          {
+            "label": "Materiale",
+            "value": "Struttura in metallo, scritte in vinile"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Targa esterna",
+        "text": "",
+        "image": "uploads/elmeg/E05.png",
+        "download": "uploads/elmeg/E05_targaesterna.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato",
+            "value": "500 × 500 mm"
+          },
+          {
+            "label": "Materiale",
+            "value": "Alluminio smaltato"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Vetrofania",
+        "text": "",
+        "image": "uploads/elmeg/E06.png",
+        "download": "uploads/elmeg/E06_vetrofania.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Supporto",
+            "value": "Tre lastre di vetro"
+          },
+          {
+            "label": "Effetto",
+            "value": "Vinile sabbiato"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Targa fuoriporta",
+        "text": "",
+        "image": "uploads/elmeg/E07.png",
+        "download": "uploads/elmeg/E07_fuoriporta.zip",
+        "background": "bianco",
+        "specs": [
+          {
+            "label": "Formato",
+            "value": "196 × 90 mm"
+          },
+          {
+            "label": "Materiale",
+            "value": "Carta pesante stampata"
+          }
+        ],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Veicolo da trasporto",
+        "text": "Esempio di livrea su furgone.",
+        "image": "uploads/elmeg/E08.png",
+        "download": "uploads/elmeg/E08_veicolo_datrasporto.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Scatole",
+        "text": "Scatole di spedizione in due formati, con marchio e pay-off.",
+        "image": "uploads/elmeg/E09.png",
+        "download": "uploads/elmeg/E09_scatole.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Cioccolato",
+        "text": "Esempio di confezione.",
+        "image": "uploads/elmeg/E10.png",
+        "download": "uploads/elmeg/E10_cioccolato.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Maglietta e pantaloni da lavoro",
+        "text": "Polo e pantaloni con marchio ricamato.",
+        "image": "uploads/elmeg/E11.png",
+        "download": "uploads/elmeg/E11_maglietta_pantaloni_lavoro.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Giacca a vento",
+        "text": "Marchio serigrafato.",
+        "image": "uploads/elmeg/E12.png",
+        "download": "uploads/elmeg/E12_giaccaavento.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Sacca e zaino",
+        "text": "Marchio serigrafato.",
+        "image": "uploads/elmeg/E13.png",
+        "download": "uploads/elmeg/E13_sacca_zaino.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Matita",
+        "text": "Marchio bianco in tampografia.",
+        "image": "uploads/elmeg/E14.png",
+        "download": "uploads/elmeg/E14_matita.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Mug",
+        "text": "Marchio a colori e pay-off, serigrafia o tampografia.",
+        "image": "uploads/elmeg/E15.png",
+        "download": "uploads/elmeg/E15_tazza.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Maglietta",
+        "text": "Marchio a colori e pay-off in serigrafia.",
+        "image": "uploads/elmeg/E16.png",
+        "download": "uploads/elmeg/E16_maglietta.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Pin",
+        "text": "Spilla in metallo color argento.",
+        "image": "uploads/elmeg/E17.png",
+        "download": "uploads/elmeg/E17_pin.zip",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
+      },
+      {
+        "title": "Borraccia",
+        "text": "Esempio di personalizzazione.",
+        "image": "",
+        "download": "",
+        "background": "bianco",
+        "specs": [],
+        "colors": [],
+        "font": ""
       }
     ]
   }
