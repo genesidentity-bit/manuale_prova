@@ -6,6 +6,7 @@
       {
         "title": "Marchio",
         "text": "Descrizione del marchio e del suo significato.",
+        "image": "uploads/marchio.png",
         "download": "uploads/marchio.png",
         "background": "bianco"
       },
