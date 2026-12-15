@@ -12,9 +12,10 @@
   "homeText": "bianco",
   "homeLogo": "nessuno",
   "homeTitleAt": [
-    794,
+    1079,
     760,
     1920,
-    1200
+    1200,
+    "right"
   ]
 }
